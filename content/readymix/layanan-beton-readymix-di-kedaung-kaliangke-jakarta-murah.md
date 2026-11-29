@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Kedaung Kaliangke Jakarta Murah"
 date: "2023-10-07"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: "[readymix]"
 ---
 

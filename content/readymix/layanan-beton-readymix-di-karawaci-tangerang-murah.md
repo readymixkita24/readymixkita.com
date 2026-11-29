@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Karawaci Tangerang Murah"
 date: "2023-08-08"
-lastmod: "2026-11-22"
+lastmod: "2026-11-29"
 categories: "[readymix]"
 ---
 
