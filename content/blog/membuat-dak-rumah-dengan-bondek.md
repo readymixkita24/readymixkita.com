@@ -1,6 +1,7 @@
 ---
 title: "Membuat Dak Rumah dengan Bondek: Panduan Lengkap dan Keunggulan Sistem Bondek"
 date: "2026-10-28"
+lastmod: "2026-12-03"
 categories:
  - "blog"
 type: "product"
@@ -29,7 +30,7 @@ Tahap pengecoran beton merupakan langkah krusial. Kami merekomendasikan pengguna
 
 ### Perbandingan Bondek dengan Sistem Dak Lainnya
 
-Untuk memberikan gambaran yang lebih jelas, berikut adalah perbandingan antara sistem dak bondek dengan beberapa opsi lainnya:
+Untuk memberikan gambaran yang lebih jelas, berikut adalah perbandingan antara sistem dak bondek dengan beberapa opsi lainnya: [seperti dak konvensional](/blog/perbandingan-dak-bondek-dan-konvensional/).
 
 
 <table class="table">

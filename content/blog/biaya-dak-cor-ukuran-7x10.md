@@ -1,6 +1,7 @@
 ---
 title: "Biaya Dak Cor Ukuran 7x10: Estimasi Terbaru dan Tips Efisien 2026"
 date: "2026-10-20"
+lastmod: "2026-12-03"
 categories:
  - "blog"
 type: "product"
@@ -31,7 +32,7 @@ Untuk memberikan gambaran yang lebih jelas, berikut adalah estimasi biaya materi
 *   **Tenaga Kerja:** Biaya tenaga kerja tukang cor umumnya dihitung berdasarkan upah harian. Dengan asumsi 4 tukang cor bekerja selama 2 hari, dan upah harian per tukang adalah Rp 300.000, total biaya tenaga kerja adalah Rp 2.400.000.
 *   **Biaya Concrete Pump:** Biaya sewa concrete pump untuk area Jabodetabek berkisar antara Rp 1.500.000 – Rp 2.500.000 per hari, tergantung pada kapasitas dan jarak tempuh.
 
-Dengan menjumlahkan semua biaya di atas, estimasi total biaya dak cor ukuran 7x10 meter adalah sekitar **Rp 40.980.000 – Rp 59.500.000**.
+Dengan menjumlahkan semua biaya di atas, estimasi total biaya dak cor ukuran 7x10 meter adalah sekitar **Rp 40.980.000 – Rp 59.500.000** — pelajari lebih lanjut tentang [ukuran cor dak beton](/blog/ukuran-cor-dak-beton/) untuk memastikan ketepatan perencanaan proyek Anda.
 
 ![Ilustrasi pengecoran dak beton dengan concrete pump](/images/blog/jasa-pengecoran-dak-rumah.jpg)
 
