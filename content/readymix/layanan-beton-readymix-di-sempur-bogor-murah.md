@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Sempur Bogor Murah"
 date: "2023-03-04"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "[readymix]"
 ---
 

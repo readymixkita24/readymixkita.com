@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K400 Fresh Beton: Update, Cek Sekarang!"
 date: "2023-06-06"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix-cor"
 ---

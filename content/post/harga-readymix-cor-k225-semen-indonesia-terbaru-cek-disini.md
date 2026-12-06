@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K225 Semen Indonesia: Terbaru, Cek Disini!"
 date: "2023-06-13"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix-cor"
 ---

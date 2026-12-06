@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K350 Adhimix: Murah dan Mutu Terjamin"
 date: "2023-06-13"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: 
   - "readymix-cor"
 ---

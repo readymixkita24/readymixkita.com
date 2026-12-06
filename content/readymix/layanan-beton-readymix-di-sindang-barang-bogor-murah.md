@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Sindang Barang Bogor Murah"
 date: "2023-02-18"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "[readymix]"
 ---
 

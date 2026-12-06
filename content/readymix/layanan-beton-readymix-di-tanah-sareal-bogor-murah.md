@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Tanah Sareal Bogor Murah"
 date: "2023-07-14"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "[readymix]"
 ---
 

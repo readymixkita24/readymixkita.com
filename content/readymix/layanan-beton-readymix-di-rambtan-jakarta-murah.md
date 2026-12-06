@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Rambtan Jakarta Murah"
 date: "2023-11-05"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "[readymix]"
 ---
 

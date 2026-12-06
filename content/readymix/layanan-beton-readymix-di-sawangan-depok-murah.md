@@ -1,7 +1,7 @@
 ---
 title: "Layanan Beton Readymix di Sawangan Depok Murah"
 date: "2023-06-04"
-lastmod: "2026-11-29"
+lastmod: "2026-12-06"
 categories: "[readymix]"
 ---
 
