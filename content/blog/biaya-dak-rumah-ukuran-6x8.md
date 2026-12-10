@@ -1,6 +1,7 @@
 ---
 title: "Biaya Dak Rumah Ukuran 6x8: Panduan Lengkap dan Estimasi 2026"
 date: "2026-10-22"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "product"
@@ -33,7 +34,7 @@ Pemilihan material merupakan faktor penentu utama biaya dak cor. Material yang u
 *   **Semen:** Jenis semen (Portland, Pozolan, dll.) juga memengaruhi harga. Semen dengan kualitas lebih tinggi cenderung lebih mahal.
 *   **Pasir dan Kerikil:** Kualitas dan sumber pasir dan kerikil juga memengaruhi harga.
 *   **Air:** Meskipun biaya air tampak kecil, kualitas air yang digunakan harus memenuhi standar untuk menghasilkan beton yang kuat.
-*   **Bondek (Opsional):** Penggunaan bondek dapat mengurangi beban beton dan biaya material, namun memerlukan biaya tambahan untuk pengadaan dan pemasangan bondek.
+*   **Bondek (Opsional):** Penggunaan bondek dapat mengurangi beban beton dan biaya material, namun memerlukan biaya tambahan untuk pengadaan dan pemasangan [bondek](/blog/ukuran-bondek-untuk-dak-rumah/).
 
 ### Ketebalan Dak
 

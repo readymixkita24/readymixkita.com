@@ -1,6 +1,7 @@
 ---
 title: "Sewa Concrete Pump: Solusi Efisien untuk Pengecoran Beton Skala Besar"
 date: "2026-10-13"
+lastmod: "2026-12-10"
 categories:
  - "blog"
 type: "service"
@@ -37,7 +38,7 @@ Terdapat beberapa jenis *concrete pump* yang umum digunakan di lapangan. Pemilih
 
 Biaya sewa *concrete pump* bervariasi tergantung pada beberapa faktor. Jenis pompa yang dipilih, durasi sewa, lokasi proyek, dan jarak tempuh merupakan faktor utama yang memengaruhi harga. Secara umum, Anda dapat memperkirakan biaya sewa *concrete pump* mulai dari Rp 8.000.000 hingga Rp 25.000.000 per hari. Harga ini bersifat estimasi dan dapat berubah sewaktu-waktu — hubungi Kami untuk penawaran terbaru dan paling akurat sesuai kebutuhan proyek Anda.
 
-Selain biaya sewa unit, Anda juga perlu memperhitungkan biaya operasional lainnya seperti biaya operator, biaya bahan bakar, dan biaya transportasi. Kami dari Readymix Kita menyediakan paket sewa yang komprehensif, termasuk operator berpengalaman dan layanan konsultasi teknis untuk memastikan kelancaran proses pengecoran Anda.
+Selain biaya sewa unit, Anda juga perlu memperhitungkan biaya operasional lainnya seperti biaya operator, biaya bahan bakar, dan biaya transportasi, terutama jika proyek Anda berada di area seperti [Bojong Depok](/pompa/jasa-sewa-concrete-pump-di-bojong-depok-harian/). Kami dari Readymix Kita menyediakan paket sewa yang komprehensif, termasuk operator berpengalaman dan layanan konsultasi teknis untuk memastikan kelancaran proses pengecoran Anda.
 
 ## Pertimbangan Penting Sebelum Melakukan Sewa Concrete Pump
 
