@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K225 Holcim: Gratis Biaya Kirim!"
 date: "2023-06-18"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix-cor"
 ---

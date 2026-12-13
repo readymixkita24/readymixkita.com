@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K250 Merah Putih: Terbaru, Cek Disini!"
 date: "2023-06-27"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix-cor"
 ---

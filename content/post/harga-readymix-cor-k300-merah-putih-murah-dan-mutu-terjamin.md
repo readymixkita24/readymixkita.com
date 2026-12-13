@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K300 Merah Putih: Murah dan Mutu Terjamin"
 date: "2023-07-04"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix-cor"
 ---

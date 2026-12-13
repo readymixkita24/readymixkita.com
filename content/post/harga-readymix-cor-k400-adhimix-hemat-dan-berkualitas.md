@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K400 Adhimix: Hemat dan Berkualitas!"
 date: "2023-06-21"
-lastmod: "2026-12-06"
+lastmod: "2026-12-13"
 categories: 
   - "readymix-cor"
 ---
