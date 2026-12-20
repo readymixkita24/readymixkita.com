@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K250 Adhimix: Gratis Biaya Kirim!"
 date: "2023-06-10"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix-cor"
 ---

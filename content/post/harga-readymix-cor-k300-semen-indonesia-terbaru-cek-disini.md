@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K300 Semen Indonesia: Terbaru, Cek Disini!"
 date: "2023-06-21"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix-cor"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K250 Fresh Beton: Terbaru, Cek Disini!"
 date: "2023-06-03"
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "readymix-cor"
 ---
