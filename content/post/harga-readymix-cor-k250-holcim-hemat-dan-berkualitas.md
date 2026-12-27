@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K250 Holcim: Hemat dan Berkualitas!"
 date: "2023-06-23"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "readymix-cor"
 ---

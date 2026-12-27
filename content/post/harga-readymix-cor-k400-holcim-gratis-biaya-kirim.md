@@ -1,7 +1,7 @@
 ---
 title: "Harga Readymix Cor K400 Holcim: Gratis Biaya Kirim!"
 date: "2023-05-31"
-lastmod: "2026-12-20"
+lastmod: "2026-12-27"
 categories: 
   - "readymix-cor"
 ---
